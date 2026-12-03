@@ -1,10 +1,14 @@
-# Environment & Secrets (keep .env.example templates)
+# Environment & Secrets (keep *.env.example templates tracked)
 .env
 .env.*
 !.env.example
 **/.env
 **/.env.*
 !**/.env.example
+*.pem
+*.key
+*.secret
+secrets.*
 
 # Node & Frontend Build
 node_modules/

@@ -216,12 +216,12 @@ const ProductCard3D = ({
     const fallbackColor = cat.includes('grocer') || cat.includes('pantry')
       ? '#00d4ff'
       : cat.includes('bever') || cat.includes('dairy')
-      ? '#00ff88'
-      : cat.includes('snack') || cat.includes('food')
-      ? '#ffaa00'
-      : cat.includes('house') || cat.includes('essential')
-      ? '#ff006e'
-      : '#00d4ff';
+        ? '#00ff88'
+        : cat.includes('snack') || cat.includes('food')
+          ? '#ffaa00'
+          : cat.includes('house') || cat.includes('essential')
+            ? '#ff006e'
+            : '#00d4ff';
     return product.color || fallbackColor;
   }, [product.color, product.category]);
 
@@ -606,9 +606,8 @@ export const ProductCarousel3D = ({
                   type="button"
                   onClick={() => setActiveIndex(idx)}
                   title={p.name}
-                  className={`h-2 rounded-full transition-all ${
-                    idx === activeIndex ? 'w-6 bg-cyan-400' : 'w-2 bg-slate-600 hover:bg-slate-400'
-                  }`}
+                  className={`h-2 rounded-full transition-all ${idx === activeIndex ? 'w-6 bg-cyan-400' : 'w-2 bg-slate-600 hover:bg-slate-400'
+                    }`}
                 />
               ))}
             </div>
